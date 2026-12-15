@@ -1105,7 +1105,7 @@
   }
 
   /* ===== VERSÃO 3 ===== */
-  .progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; pointer-events: none; }
+  .progress { position: absolute; left: 30px; right: 30px; bottom: -1px; border-radius: 3px; height: 3px; pointer-events: none; }
   .progress span { display: block; height: 100%; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--petal), var(--rose), var(--terracotta)); }
   nav { transition: padding 0.3s, box-shadow 0.3s; }
   nav.scrolled { padding-top: 12px; padding-bottom: 12px; box-shadow: 0 6px 24px rgba(58,38,32,0.08); }
@@ -2285,7 +2285,7 @@ function toggleFaq(item) {
 const bar = $('.progress span'), nav = $('nav'), fl = $('.float-cta');
 const links = $$('.nav-links a');
 // cada seção da página aponta para o item do menu que a representa (na ordem em que aparecem)
-const SPY = { 'sobre': '#sobre', 'abordagem': '#abordagem', 'como-funciona': '#como-funciona', 'transformacao': '#como-funciona', 'suas-duvidas': '#como-funciona', 'sessoes': '#como-funciona', 'avaliacao': '#avaliacao', 'faq': '#faq', 'artigos': 'artigos/', 'psi-por-ai': '#psi-por-ai' };
+const SPY = { 'voce-se-identifica': '#sobre', 'para-voce': '#sobre', 'identidade-feminina': '#sobre', 'sobre': '#sobre', 'abordagem': '#abordagem', 'como-funciona': '#como-funciona', 'transformacao': '#como-funciona', 'suas-duvidas': '#como-funciona', 'sessoes': '#como-funciona', 'consultorio': '#como-funciona', 'agendar': '#como-funciona', 'avaliacao': '#avaliacao', 'faq': '#faq', 'artigos': 'artigos/', 'instagram': 'artigos/', 'psi-por-ai': '#psi-por-ai' };
 const secs = $$('body > section[id]');
 function onScroll() {
   const max = document.documentElement.scrollHeight - window.innerHeight, y = window.scrollY;
@@ -2293,7 +2293,7 @@ function onScroll() {
   nav.classList.toggle('scrolled', y > 20);
   fl.classList.toggle('show', y > 600);
   let id = null;
-  secs.forEach(function (sc) { if (sc.offsetParent !== null && sc.getBoundingClientRect().top < window.innerHeight * 0.4) id = sc.id; });
+  secs.forEach(function (sc) { if (sc.offsetParent !== null && sc.getBoundingClientRect().top <= nav.offsetHeight + window.innerHeight * 0.3) id = sc.id; });
   const alvo = id && SPY[id];
   links.forEach(function (a) {
     const on = !!alvo && a.getAttribute('href') === alvo, was = a.classList.contains('active');
