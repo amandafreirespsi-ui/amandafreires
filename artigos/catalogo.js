@@ -17,7 +17,7 @@ window.ARTIGOS = [
   {
     "slug": "por-que-eu-me-comparo-tanto-nas-redes-sociais",
     "titulo": "Por que eu me comparo tanto com as outras pessoas nas redes sociais?",
-    "resumo": "A comparação nas redes sociais é comum e costuma dizer mais sobre o que você valoriza do que sobre o que falta em você. Veja como lidar com ela.",
+    "resumo": "A comparação nas redes sociais é comum e pode dizer mais sobre o que você valoriza do que sobre o que falta em você. Veja como lidar com ela.",
     "tema": "Autoestima",
     "publicar": "2026-11-15T10:00:00-03:00"
   },
@@ -73,21 +73,21 @@ window.ARTIGOS = [
   {
     "slug": "como-saber-o-que-eu-quero-da-minha-vida",
     "titulo": "Como saber o que eu quero da minha vida?",
-    "resumo": "Saber o que se quer costuma ser um processo gradual. Veja por que é difícil responder e por onde começar, sem precisar de um plano pronto.",
+    "resumo": "Saber o que se quer pode ser um processo gradual. Veja por que é difícil responder e por onde começar, sem precisar de um plano pronto.",
     "tema": "Identidade e autoconhecimento",
     "publicar": "2026-11-26T18:57:00-03:00"
   },
   {
     "slug": "como-lidar-com-o-medo-de-decepcionar-as-pessoas",
     "titulo": "Como lidar com o medo de decepcionar as pessoas?",
-    "resumo": "O medo de decepcionar é comum e costuma ter história. Entenda de onde ele vem e como começar a tomar decisões sem viver sob a expectativa dos outros.",
+    "resumo": "O medo de decepcionar é comum e pode ter história. Entenda de onde ele vem e como começar a tomar decisões sem viver sob a expectativa dos outros.",
     "tema": "Autoestima",
     "publicar": "2026-11-26T18:56:00-03:00"
   },
   {
     "slug": "terapia-online-funciona-como-e-a-primeira-sessao",
     "titulo": "Terapia online funciona? Como é a primeira sessão?",
-    "resumo": "Veja o que as pesquisas dizem sobre a terapia online, o que a regulamentação do Conselho Federal de Psicologia prevê e como costuma ser a primeira sessão.",
+    "resumo": "Veja o que as pesquisas dizem sobre a terapia online, o que a regulamentação do Conselho Federal de Psicologia prevê e como pode ser a primeira sessão.",
     "tema": "Começando a terapia",
     "publicar": "2026-11-26T18:55:00-03:00"
   },
@@ -129,14 +129,14 @@ window.ARTIGOS = [
   {
     "slug": "como-lidar-com-a-ansiedade-antes-de-uma-decisao-importante",
     "titulo": "Como lidar com a ansiedade antes de uma decisão importante?",
-    "resumo": "Escolher uma faixa de carreira, mudar de cidade ou terminar uma relação costuma gerar ansiedade. Entenda por que o desconhecido incomoda e como decidir com mais calma.",
+    "resumo": "Escolher uma faixa de carreira, mudar de cidade ou terminar uma relação pode gerar ansiedade. Entenda por que o desconhecido incomoda e como decidir com mais calma.",
     "tema": "Ansiedade",
     "publicar": "2026-11-30T10:00:00-03:00"
   },
   {
     "slug": "como-terminar-um-relacionamento-sem-se-perder-de-si",
     "titulo": "Como terminar um relacionamento sem se perder de si?",
-    "resumo": "Depois de um término, muita gente sente que perdeu parte de quem era. Entenda o que a pesquisa diz sobre o término e a identidade e como cuidar de si nessa fase.",
+    "resumo": "Depois de um término, algumas pessoas sente que perdeu parte de quem era. Entenda o que a pesquisa diz sobre o término e a identidade e como cuidar de si nessa fase.",
     "tema": "Relacionamentos",
     "publicar": "2026-12-01T10:00:00-03:00"
   },
@@ -153,5 +153,103 @@ window.ARTIGOS = [
     "resumo": "Não existe um prazo único para a terapia. Veja o que a pesquisa diz sobre o número de sessões, o que influencia a duração e como conversar sobre isso com a psicóloga.",
     "tema": "Começando a terapia",
     "publicar": "2026-12-03T10:00:00-03:00"
+  },
+  {
+    "slug": "ciume-no-relacionamento-de-onde-vem-e-como-conversar",
+    "titulo": "Ciúme no relacionamento: de onde vem e como conversar sobre isso?",
+    "resumo": "O ciúme pode aparecer em muitas relações. Entenda o que ele pode estar dizendo, como conversar sem acusar e quando ele passa a ser controle.",
+    "tema": "Relacionamentos",
+    "publicar": "2026-12-08T10:00:00-03:00"
+  },
+  {
+    "slug": "voltei-para-o-brasil-e-nao-me-sinto-em-casa-choque-cultural-reverso",
+    "titulo": "Voltei para o Brasil e não me sinto em casa: o que é o choque cultural reverso?",
+    "resumo": "Voltar para o Brasil depois de morar fora também pode ser difícil. Entenda o que a literatura chama de choque cultural reverso e o que algumas pessoas fazem para atravessar essa fase.",
+    "tema": "Brasileiras no exterior",
+    "publicar": "2026-12-08T19:00:00-03:00"
+  },
+  {
+    "slug": "como-reconhecer-sinais-de-um-relacionamento-abusivo",
+    "titulo": "Como reconhecer sinais de um relacionamento abusivo?",
+    "resumo": "Violência na relação nem sempre começa com agressão física. Veja o que a OMS descreve, quais sinais algumas pessoas relatam e onde buscar proteção no Brasil e no exterior.",
+    "tema": "Relacionamentos",
+    "publicar": "2026-12-09T10:00:00-03:00"
+  },
+  {
+    "slug": "estudante-de-psicologia-como-lidar-com-a-sobrecarga-da-graduacao",
+    "titulo": "Estudante de psicologia: como lidar com a sobrecarga da graduação?",
+    "resumo": "Estágio, leituras, supervisão e a própria vida ao mesmo tempo. Veja o que um estudo com estudantes universitários de vários países mostra e o que pode aliviar a sobrecarga.",
+    "tema": "Estudantes de psicologia",
+    "publicar": "2026-12-09T19:00:00-03:00"
+  },
+  {
+    "slug": "emocoes-intensas-como-lidar-sem-explodir-nem-engolir-tudo",
+    "titulo": "Emoções intensas: como lidar sem explodir nem engolir tudo?",
+    "resumo": "Quando a emoção vem forte, algumas pessoas explodem e outras engolem. Veja o que uma meta-análise diz sobre as estratégias que as pessoas usam e o que pode ajudar.",
+    "tema": "Regulação emocional",
+    "publicar": "2026-12-10T10:00:00-03:00"
+  },
+  {
+    "slug": "ansiedade-com-visto-e-documentos-como-lidar-com-a-incerteza",
+    "titulo": "Ansiedade com visto e documentos: como lidar com a incerteza de ficar ou voltar?",
+    "resumo": "Esperar uma resposta sobre visto ou documentos pode deixar a cabeça em alerta. Entenda o que a pesquisa descreve sobre o medo do desconhecido e o que pode ajudar.",
+    "tema": "Brasileiras no exterior",
+    "publicar": "2026-12-10T19:00:00-03:00"
+  },
+  {
+    "slug": "por-que-eu-penso-demais-o-que-a-pesquisa-diz-sobre-ruminacao",
+    "titulo": "Por que eu penso demais? O que a pesquisa diz sobre ruminação",
+    "resumo": "Repassar a mesma conversa na cabeça pode virar um hábito. Veja o que uma revisão descreve sobre ruminação e o que algumas pessoas fazem para sair do ciclo.",
+    "tema": "Ansiedade",
+    "publicar": "2026-12-11T10:00:00-03:00"
+  },
+  {
+    "slug": "namorar-alguem-de-outra-cultura-o-que-pode-gerar-conflito-e-o-que-ajuda",
+    "titulo": "Namorar alguém de outra cultura: o que pode gerar conflito e o que ajuda?",
+    "resumo": "Línguas, costumes e expectativas diferentes entram na relação. Veja o que algumas pessoas descrevem sobre conflitos entre culturas e o que pode ajudar o casal.",
+    "tema": "Brasileiras no exterior",
+    "publicar": "2026-12-11T19:00:00-03:00"
+  },
+  {
+    "slug": "burnout-aos-20-e-poucos-anos-quando-o-cansaco-do-trabalho-passa-do-limite",
+    "titulo": "Burnout aos 20 e poucos anos: quando o cansaço do trabalho passa do limite?",
+    "resumo": "Cansaço depois do trabalho é diferente de esgotamento. Veja como a OMS define burnout, o que algumas pessoas descrevem e por que a avaliação médica importa.",
+    "tema": "Carreira e trabalho",
+    "publicar": "2026-12-12T10:00:00-03:00"
+  },
+  {
+    "slug": "estudante-de-psicologia-como-escolher-uma-abordagem",
+    "titulo": "Estudante de psicologia: como escolher uma abordagem?",
+    "resumo": "Psicanálise, TCC, ACP, gestalt e outras. Veja perguntas que podem ajudar quem estuda psicologia a escolher uma abordagem e quais cuidados vale ter com a formação.",
+    "tema": "Estudantes de psicologia",
+    "publicar": "2026-12-12T19:00:00-03:00"
+  },
+  {
+    "slug": "procrastinacao-por-que-eu-adio-o-que-e-importante-para-mim",
+    "titulo": "Procrastinação: por que eu adio o que é importante para mim?",
+    "resumo": "Adiar o que importa pode ter a ver com o que a tarefa faz você sentir. Veja o que uma revisão descreve sobre procrastinação e regulação do humor e o que pode ajudar.",
+    "tema": "Regulação emocional",
+    "publicar": "2026-12-13T10:00:00-03:00"
+  },
+  {
+    "slug": "vergonha-por-que-ela-aparece-e-como-lidar-sem-se-esconder",
+    "titulo": "Vergonha: por que ela aparece e como lidar sem se esconder?",
+    "resumo": "A vergonha pode vir depois de um erro, de um comentário ou sem motivo claro. Entenda o que algumas pessoas descrevem e o que pode ajudar a atravessá-la.",
+    "tema": "Autoestima",
+    "publicar": "2026-12-13T19:00:00-03:00"
+  },
+  {
+    "slug": "inseguranca-no-primeiro-emprego-como-lidar-com-a-sensacao-de-nao-dar-conta",
+    "titulo": "Insegurança no primeiro emprego: como lidar com a sensação de não dar conta?",
+    "resumo": "O primeiro emprego traz regras novas, cobrança e medo de errar. Veja o que algumas pessoas descrevem e o que pode ajudar a atravessar o começo.",
+    "tema": "Carreira e trabalho",
+    "publicar": "2026-12-14T10:00:00-03:00"
+  },
+  {
+    "slug": "como-lidar-com-criticas-sem-ficar-abalada-por-dias",
+    "titulo": "Como lidar com críticas sem ficar abalada por dias?",
+    "resumo": "Uma crítica pode ficar na cabeça por muito tempo. Veja o que algumas pessoas descrevem e passos para separar o que é útil do que só machuca.",
+    "tema": "Autoestima",
+    "publicar": "2026-12-14T19:00:00-03:00"
   }
 ];
