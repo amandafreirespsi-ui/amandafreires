@@ -251,5 +251,166 @@ window.ARTIGOS = [
     "resumo": "Uma crítica pode ficar na cabeça por muito tempo. Veja o que algumas pessoas descrevem e passos para separar o que é útil do que só machuca.",
     "tema": "Autoestima",
     "publicar": "2026-12-14T19:00:00-03:00"
+  },
+  {
+    "slug": "fim-de-ano-como-olhar-para-o-que-voce-viveu-sem-se-punir",
+    "titulo": "Fim de ano: como olhar para o que você viveu sem se punir?",
+    "resumo": "Dezembro traz listas, balanços e a sensação de que o ano passou rápido. Veja como olhar para o que aconteceu sem transformar isso em cobrança.",
+    "tema": "Autoestima",
+    "publicar": "2026-12-15T19:00:00-03:00"
+  },
+  {
+    "slug": "escrever-sobre-o-que-voce-sente-o-que-a-pesquisa-diz-sobre-escrita-expressiva",
+    "titulo": "Escrever sobre o que você sente: o que a pesquisa diz sobre escrita expressiva",
+    "resumo": "Escrever sobre emoções e acontecimentos importantes é um recurso estudado. Veja o que uma meta-análise com 146 estudos encontrou e como experimentar.",
+    "tema": "Regulação emocional",
+    "publicar": "2026-12-16T10:00:00-03:00"
+  },
+  {
+    "slug": "rejeicao-por-que-doi-tanto-e-o-que-pode-ajudar",
+    "titulo": "Rejeição: por que dói tanto e o que pode ajudar?",
+    "resumo": "Uma mensagem sem resposta, um convite que não veio, um não. Veja o que um estudo com ressonância magnética descreve sobre a dor de ser excluída.",
+    "tema": "Relacionamentos",
+    "publicar": "2026-12-16T19:00:00-03:00"
+  },
+  {
+    "slug": "vazio-emocional-o-que-algumas-pessoas-descrevem-e-o-que-pode-ajudar",
+    "titulo": "Vazio emocional: o que algumas pessoas descrevem e o que pode ajudar?",
+    "resumo": "Sentir um vazio sem saber de onde ele vem é uma experiência que algumas pessoas relatam. Veja o que pode estar por trás e quais caminhos podem ajudar.",
+    "tema": "Identidade e autoconhecimento",
+    "publicar": "2026-12-17T10:00:00-03:00"
+  },
+  {
+    "slug": "como-saber-se-estou-me-anulando-em-um-relacionamento",
+    "titulo": "Como saber se estou me anulando em um relacionamento?",
+    "resumo": "Concordar para evitar briga, deixar de lado o que você gosta, medir cada palavra. Veja sinais que algumas pessoas descrevem e o que pode ajudar a se reencontrar.",
+    "tema": "Relacionamentos",
+    "publicar": "2026-12-17T19:00:00-03:00"
+  },
+  {
+    "slug": "raiva-o-que-ela-pode-estar-dizendo-e-como-lidar",
+    "titulo": "Raiva: o que ela pode estar dizendo e como lidar?",
+    "resumo": "A raiva aparece em reuniões, em casa e nas redes. Veja o que algumas pessoas descrevem sobre ela e o que pode ajudar a lidar sem explodir nem guardar.",
+    "tema": "Regulação emocional",
+    "publicar": "2026-12-18T10:00:00-03:00"
+  },
+  {
+    "slug": "falar-outra-lingua-e-se-sentir-outra-pessoa-o-que-a-pesquisa-diz",
+    "titulo": "Falar outra língua e se sentir outra pessoa: o que a pesquisa diz?",
+    "resumo": "Em outro idioma, algumas pessoas se sentem mais formais, mais calmas ou menos engraçadas. Veja o que um estudo com bilíngues descreve e o que pode ajudar.",
+    "tema": "Brasileiras no exterior",
+    "publicar": "2026-12-18T19:00:00-03:00"
+  },
+  {
+    "slug": "a-relacao-com-a-psicologa-importa-o-que-a-pesquisa-diz-sobre-alianca-terapeutica",
+    "titulo": "A relação com a psicóloga importa? O que a pesquisa diz sobre aliança terapêutica",
+    "resumo": "Antes de decidir continuar uma terapia, algumas pessoas se perguntam se a relação com a psicóloga faz diferença. Veja o que uma meta-análise de 295 estudos encontrou.",
+    "tema": "Começando a terapia",
+    "publicar": "2026-12-19T10:00:00-03:00"
+  },
+  {
+    "slug": "medo-de-ficar-de-fora-fomo-nas-festas-de-fim-de-ano",
+    "titulo": "Medo de ficar de fora (FOMO) nas festas de fim de ano: o que fazer?",
+    "resumo": "Stories de festa, grupos animados e convites que não chegaram. Veja como a pesquisa define o medo de ficar de fora e o que pode ajudar em dezembro.",
+    "tema": "Ansiedade",
+    "publicar": "2026-12-19T19:00:00-03:00"
+  },
+  {
+    "slug": "metas-de-ano-novo-o-que-a-pesquisa-diz-sobre-formar-habitos",
+    "titulo": "Metas de ano novo: o que a pesquisa diz sobre formar hábitos?",
+    "resumo": "Antes de montar uma lista de metas para janeiro, veja o que um estudo com 96 voluntários encontrou sobre o tempo para formar um hábito e sobre falhar um dia.",
+    "tema": "Identidade e autoconhecimento",
+    "publicar": "2026-12-20T10:00:00-03:00"
+  },
+  {
+    "slug": "autoconhecimento-por-onde-comecar",
+    "titulo": "Autoconhecimento: por onde começar?",
+    "resumo": "Conhecer a si mesma não exige um método complicado. Veja perguntas, práticas simples e cuidados para começar, e quando a psicoterapia pode ajudar.",
+    "tema": "Identidade e autoconhecimento",
+    "publicar": "2026-12-20T19:00:00-03:00"
+  },
+  {
+    "slug": "cuidar-de-todo-mundo-e-esquecer-de-voce-como-reequilibrar",
+    "titulo": "Cuidar de todos e esquecer de você: como reequilibrar?",
+    "resumo": "Ser a pessoa que ajuda, escuta e resolve pode cansar. Veja sinais que algumas pessoas descrevem e passos para incluir o próprio cuidado.",
+    "tema": "Autoestima",
+    "publicar": "2026-12-21T10:00:00-03:00"
+  },
+  {
+    "slug": "estudante-de-psicologia-como-aproveitar-a-supervisao",
+    "titulo": "Estudante de psicologia: como aproveitar melhor a supervisão?",
+    "resumo": "A supervisão de estágio é um espaço de aprendizado e de dúvida. Veja como se preparar, o que levar e como cuidar do sigilo para aproveitar melhor.",
+    "tema": "Estudantes de psicologia",
+    "publicar": "2026-12-21T19:00:00-03:00"
+  },
+  {
+    "slug": "luto-depois-de-um-termino-o-que-algumas-pessoas-descrevem",
+    "titulo": "Luto depois de um término: o que algumas pessoas descrevem?",
+    "resumo": "Depois do fim de um relacionamento, a rotina muda e a saudade aparece sem aviso. Veja o que algumas pessoas descrevem e o que pode ajudar a atravessar essa fase.",
+    "tema": "Relacionamentos",
+    "publicar": "2026-12-22T10:00:00-03:00"
+  },
+  {
+    "slug": "culpa-de-estar-longe-quando-alguem-da-familia-precisa-de-voce",
+    "titulo": "Culpa de estar longe quando alguém da família precisa de você",
+    "resumo": "Uma internação, uma queda, uma notícia ruim: quem mora fora pode sentir culpa por não estar presente. Veja o que algumas pessoas descrevem e o que pode ajudar.",
+    "tema": "Brasileiras no exterior",
+    "publicar": "2026-12-22T19:00:00-03:00"
+  },
+  {
+    "slug": "pedir-o-que-voce-precisa-em-um-relacionamento",
+    "titulo": "Pedir o que você precisa em um relacionamento: por onde começar?",
+    "resumo": "Esperar que a outra pessoa adivinhe pode gerar mágoa. Veja como algumas pessoas descrevem a dificuldade de pedir e formas de começar uma conversa.",
+    "tema": "Relacionamentos",
+    "publicar": "2026-12-23T10:00:00-03:00"
+  },
+  {
+    "slug": "nao-gosto-do-meu-curso-o-que-fazer-com-essa-duvida",
+    "titulo": "Não gosto do meu curso: o que fazer com essa dúvida?",
+    "resumo": "Perceber, no meio da graduação, que o curso não é o que você imaginava pode assustar. Veja perguntas para se orientar e quando buscar apoio.",
+    "tema": "Carreira e trabalho",
+    "publicar": "2026-12-23T19:00:00-03:00"
+  },
+  {
+    "slug": "conversas-dificeis-como-se-preparar",
+    "titulo": "Conversas difíceis: como se preparar para falar o que precisa ser dito?",
+    "resumo": "Adiar uma conversa difícil cansa. Veja como algumas pessoas se preparam, o que pode ajudar durante o diálogo e o que fazer quando a conversa não sai como o planejado.",
+    "tema": "Relacionamentos",
+    "publicar": "2026-12-24T10:00:00-03:00"
+  },
+  {
+    "slug": "o-que-e-psicoeducacao-e-como-grupos-para-mulheres-podem-ajudar",
+    "titulo": "O que é psicoeducação e como grupos para mulheres podem ajudar?",
+    "resumo": "Psicoeducação é um formato de aprendizado sobre saúde mental. Veja o que ela é, como funciona em grupo e o que ela pode e não pode oferecer.",
+    "tema": "Começando a terapia",
+    "publicar": "2026-12-24T19:00:00-03:00"
+  },
+  {
+    "slug": "culpa-de-descansar-por-que-parar-pesa-tanto",
+    "titulo": "Culpa de descansar: por que parar pesa tanto?",
+    "resumo": "Sentar no sofá e pensar no que está atrasado. Veja o que algumas pessoas descrevem sobre a culpa de descansar e como experimentar pausas sem punição.",
+    "tema": "Autoestima",
+    "publicar": "2026-12-25T10:00:00-03:00"
+  },
+  {
+    "slug": "solidao-e-solitude-como-ficar-bem-sozinha",
+    "titulo": "Solidão e solitude: o que muda entre se sentir sozinha e estar bem sozinha?",
+    "resumo": "Estar só pode ser dor ou descanso. Veja como algumas pessoas descrevem a diferença entre solidão e solitude e o que pode ajudar em cada caso.",
+    "tema": "Identidade e autoconhecimento",
+    "publicar": "2026-12-25T19:00:00-03:00"
+  },
+  {
+    "slug": "quando-voce-sabe-a-resposta-e-ainda-assim-nao-decide",
+    "titulo": "Quando você já sabe a resposta e ainda assim não decide",
+    "resumo": "Saber o que fazer e não conseguir agir é uma experiência que algumas pessoas descrevem. Veja o que pode estar por trás e como dar o primeiro passo.",
+    "tema": "Identidade e autoconhecimento",
+    "publicar": "2026-12-26T10:00:00-03:00"
+  },
+  {
+    "slug": "ambivalencia-querer-duas-coisas-ao-mesmo-tempo",
+    "titulo": "Ambivalência: o que fazer quando você quer duas coisas ao mesmo tempo?",
+    "resumo": "Querer ficar e querer ir, amar e sentir raiva, desejar mudar e ter medo. Veja o que é ambivalência e como conviver com ela.",
+    "tema": "Identidade e autoconhecimento",
+    "publicar": "2026-12-26T19:00:00-03:00"
   }
 ];
